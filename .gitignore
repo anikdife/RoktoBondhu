@@ -1,0 +1,33 @@
+# Env & secrets
+.env
+*.env
+!.env.example
+**/firebase-service-account.json
+**/*credentials*.json
+android/app/google-services.json
+**/__pycache__/
+
+# Go
+backend/bin/
+**/*.exe
+**/*.test
+
+# Docker / DB volumes
+infra/postgres_data/
+
+# Android (for when the client is added in a later pass)
+android/.gradle/
+android/local.properties
+android/*/build/
+android/.idea/
+**/build/
+*.apk
+*.aab
+
+# Generated artifacts and local tooling
+output/
+tmp/
+*.mp4
+
+# OS
+.DS_Store

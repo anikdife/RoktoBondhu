@@ -1,0 +1,83 @@
+# Bring this stack up with: docker compose --env-file .env up -d --build
+# (copy ../.env.example to ./.env first and fill in real values).
+
+services:
+  postgres:
+    image: postgis/postgis:15-3.3-alpine
+    container_name: rokto_postgres
+    restart: always
+    environment:
+      POSTGRES_DB: roktobondhu
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    command: ["postgres", "-c", "shared_buffers=128MB", "-c", "max_connections=50"]
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      # Runs automatically ONLY on first boot of a fresh volume -- see the
+      # comment at the top of the migration file itself.
+      - ../backend/migrations:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    deploy:
+      resources:
+        limits:
+          memory: 400M
+
+  api:
+    build:
+      context: ../backend
+    container_name: rokto_api
+    restart: always
+    ports:
+      - "100.115.158.49:8082:8080"
+      - "127.0.0.1:8082:8080"
+    environment:
+      PORT: "8080"
+      DATABASE_URL: postgres://postgres:${DB_PASSWORD}@postgres:5432/roktobondhu?sslmode=disable
+      FIREBASE_PROJECT_ID: ${FIREBASE_PROJECT_ID}
+      GOOGLE_SERVICE_ACCOUNT_FILE: /secrets/firebase-service-account.json
+      TWILIO_ACCOUNT_SID: ${TWILIO_ACCOUNT_SID:-}
+      TWILIO_AUTH_TOKEN: ${TWILIO_AUTH_TOKEN:-}
+      TWILIO_PROXY_SERVICE_SID: ${TWILIO_PROXY_SERVICE_SID:-}
+      TWILIO_API_KEY_SID: ${TWILIO_API_KEY_SID:-}
+      TWILIO_API_KEY_SECRET: ${TWILIO_API_KEY_SECRET:-}
+      TWILIO_TWIML_APP_SID: ${TWILIO_TWIML_APP_SID:-}
+      TWILIO_PUSH_CREDENTIAL_SID: ${TWILIO_PUSH_CREDENTIAL_SID:-}
+      TWILIO_VOICE_WEBHOOK_URL: ${TWILIO_VOICE_WEBHOOK_URL:-}
+      EXTERNAL_WEBHOOK_SECRET: ${EXTERNAL_WEBHOOK_SECRET:-}
+      REQUEST_RADIUS_KM: ${REQUEST_RADIUS_KM:-50}
+      REQUEST_DOCUMENT_DIR: /data/request-documents
+      PRIVACY_OPERATOR_NAME: ${PRIVACY_OPERATOR_NAME:-Md Aminul Islam}
+      PRIVACY_CONTACT_EMAIL: ${PRIVACY_CONTACT_EMAIL:-privacy@scholarpath.au}
+      PUBLIC_BASE_URL: ${PUBLIC_BASE_URL:-https://rokto.scholarpath.au}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      ADMIN_TAILSCALE_HOST: ${ADMIN_TAILSCALE_HOST:-100.115.158.49}
+      ADMIN_TAILSCALE_SERVE_HOST: ${ADMIN_TAILSCALE_SERVE_HOST:-cognitive-2.taile07929.ts.net}
+    volumes:
+      # Mount your real Firebase service account JSON (used only for
+      # server -> FCM push auth) read-only into the container. Never bake
+      # this file into the image.
+      - ./secrets/firebase-service-account.json:/secrets/firebase-service-account.json:ro
+      - request_documents:/data/request-documents
+    depends_on:
+      postgres:
+        condition: service_healthy
+    deploy:
+      resources:
+        limits:
+          memory: 200M
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: rokto_tunnel
+    restart: always
+    command: tunnel --no-autoupdate run --token ${CLOUDFLARE_TUNNEL_TOKEN}
+    depends_on:
+      - api
+
+volumes:
+  postgres_data:
+  request_documents:

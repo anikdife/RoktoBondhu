@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/midnight_obsidian"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingTop="18dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="36dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+                <TextView
+                    android:id="@+id/tvStepIndicator"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/emergency_request_title"
+                    android:textColor="@color/emergency_amber"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:text="@string/find_right_donor_faster"
+                    android:textColor="@color/text_primary_on_dark"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/btnGoHome"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_location_status_pill"
+                android:contentDescription="@string/go_to_home"
+                android:padding="11dp"
+                android:src="@drawable/ic_home"
+                app:tint="@color/text_primary_on_dark" />
+        </LinearLayout>
+
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/tabRequestSteps"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_request_tabs"
+            app:tabGravity="fill"
+            app:tabIndicatorColor="@color/crimson_vitality"
+            app:tabIndicatorFullWidth="false"
+            app:tabMode="fixed"
+            app:tabRippleColor="@color/crimson_vitality"
+            app:tabSelectedTextColor="@color/white"
+            app:tabTextColor="@color/text_secondary_on_dark" />
+
+        <!-- STEP 1: request details -->
+        <LinearLayout
+            android:id="@+id/groupStep1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/create_request_title"
+                android:textColor="@color/text_primary_on_dark"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/tailor_form_choice"
+                android:textColor="@color/text_secondary_on_dark"
+                android:textSize="13sp" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                app:cardBackgroundColor="@color/surface_card"
+                app:cardCornerRadius="22dp"
+                app:strokeColor="@color/divider"
+                app:strokeWidth="1dp">
+                <RadioGroup
+                    android:id="@+id/radioWho"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="10dp">
+                    <com.google.android.material.radiobutton.MaterialRadioButton
+                        android:id="@+id/rbForMyself"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:checked="true"
+                        android:gravity="center_vertical"
+                        android:paddingHorizontal="10dp"
+                        android:text="@string/for_myself"
+                        android:textColor="@color/text_primary_on_dark"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        app:buttonTint="@color/crimson_vitality" />
+                    <com.google.android.material.radiobutton.MaterialRadioButton
+                        android:id="@+id/rbForSomeoneElse"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:gravity="center_vertical"
+                        android:paddingHorizontal="10dp"
+                        android:text="@string/for_someone_else"
+                        android:textColor="@color/text_primary_on_dark"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        app:buttonTint="@color/crimson_vitality" />
+                </RadioGroup>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardSelfBloodGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                app:cardBackgroundColor="#172F2D"
+                app:cardCornerRadius="20dp"
+                app:strokeColor="@color/bio_green"
+                app:strokeWidth="1dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="18dp">
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/saved_blood_group"
+                            android:textColor="@color/bio_green"
+                            android:textSize="11sp"
+                            android:textStyle="bold" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="@string/saved_group_auto_used"
+                            android:textColor="@color/text_secondary_on_dark"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+                    <TextView
+                        android:id="@+id/tvSelfBloodGroup"
+                        android:layout_width="58dp"
+                        android:layout_height="58dp"
+                        android:background="@drawable/bg_blood_group_selected"
+                        android:gravity="center"
+                        android:text="--"
+                        android:textColor="@color/white"
+                        android:textSize="22sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <LinearLayout
+                android:id="@+id/layoutSomeoneElse"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilPatientName"
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                            android:hint="@string/patient_name"
+                    app:boxStrokeColor="@color/crimson_vitality">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etPatientName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="textCapWords"
+                        android:textColor="@color/text_primary_on_dark" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilAttendantPhone"
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                            android:hint="@string/hospital_contact_number"
+                    app:boxStrokeColor="@color/crimson_vitality">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etAttendantPhone"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="phone"
+                        android:textColor="@color/text_primary_on_dark" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/patient_blood_group"
+                    android:textColor="@color/text_primary_on_dark"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+                <GridLayout
+                    android:id="@+id/gridBloodGroupRequest"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:columnCount="4">
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnReqAPos" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="50dp" android:layout_columnWeight="1" android:layout_margin="3dp" android:text="A+" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnReqANeg" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="50dp" android:layout_columnWeight="1" android:layout_margin="3dp" android:text="A-" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnReqBPos" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="50dp" android:layout_columnWeight="1" android:layout_margin="3dp" android:text="B+" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnReqBNeg" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="50dp" android:layout_columnWeight="1" android:layout_margin="3dp" android:text="B-" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnReqABPos" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="50dp" android:layout_columnWeight="1" android:layout_margin="3dp" android:text="AB+" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnReqABNeg" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="50dp" android:layout_columnWeight="1" android:layout_margin="3dp" android:text="AB-" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnReqOPos" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="50dp" android:layout_columnWeight="1" android:layout_margin="3dp" android:text="O+" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnReqONeg" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="50dp" android:layout_columnWeight="1" android:layout_margin="3dp" android:text="O-" />
+                </GridLayout>
+            </LinearLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilBagsNeeded"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                    android:hint="@string/number_of_bags"
+                app:boxStrokeColor="@color/crimson_vitality"
+                app:helperText="Usually 1–4 bags; confirm with the hospital">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etBagsNeeded"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="number"
+                    android:text="1"
+                    android:textColor="@color/text_primary_on_dark" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPickRequestForm"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="12dp"
+                android:text="@string/attach_requisition_optional"
+                android:textAllCaps="false"
+                app:icon="@android:drawable/ic_menu_upload" />
+            <TextView
+                android:id="@+id/tvRequestFormStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="7dp"
+                android:text="@string/supported_document_types"
+                android:textColor="@color/text_secondary_on_dark"
+                android:textSize="12sp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnStep1Next"
+                style="@style/Theme.RoktoBondhu.HeroButton"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:layout_marginTop="20dp"
+                android:text="@string/continue_to_location" />
+        </LinearLayout>
+
+        <!-- STEP 2: hospital and location -->
+        <LinearLayout
+            android:id="@+id/groupStep2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/where_is_patient"
+                android:textColor="@color/text_primary_on_dark"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/choose_location_explanation"
+                android:textColor="@color/text_secondary_on_dark"
+                android:textSize="13sp" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                app:cardBackgroundColor="@color/surface_card"
+                app:cardCornerRadius="22dp"
+                app:strokeColor="@color/divider"
+                app:strokeWidth="1dp">
+                <RadioGroup
+                    android:id="@+id/radioLocationMode"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="10dp">
+                    <com.google.android.material.radiobutton.MaterialRadioButton
+                        android:id="@+id/rbUseMyLocation"
+                        android:layout_width="match_parent"
+                        android:layout_height="58dp"
+                        android:gravity="center_vertical"
+                        android:paddingHorizontal="10dp"
+                        android:text="@string/location_method_gps"
+                        android:textColor="@color/text_primary_on_dark"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        app:buttonTint="@color/bio_green" />
+                    <com.google.android.material.radiobutton.MaterialRadioButton
+                        android:id="@+id/rbChooseHospital"
+                        android:layout_width="match_parent"
+                        android:layout_height="58dp"
+                        android:checked="true"
+                        android:gravity="center_vertical"
+                        android:paddingHorizontal="10dp"
+                        android:text="@string/location_method_hospital"
+                        android:textColor="@color/text_primary_on_dark"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        app:buttonTint="@color/bio_green" />
+                    <com.google.android.material.radiobutton.MaterialRadioButton
+                        android:id="@+id/rbNoLocation"
+                        android:layout_width="match_parent"
+                        android:layout_height="58dp"
+                        android:gravity="center_vertical"
+                        android:paddingHorizontal="10dp"
+                        android:text="@string/location_method_area"
+                        android:textColor="@color/text_primary_on_dark"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        app:buttonTint="@color/bio_green" />
+                </RadioGroup>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:id="@+id/tvLocationModeHelp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_location_status_pill"
+                android:padding="12dp"
+                android:text="@string/hospital_search_instruction"
+                android:textColor="@color/bio_green"
+                android:textSize="12sp" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilHospitalName"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                        android:hint="@string/hospital_name"
+                app:boxStrokeColor="@color/crimson_vitality">
+                <AutoCompleteTextView
+                    android:id="@+id/etHospitalName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:completionThreshold="3"
+                    android:inputType="textCapWords"
+                    android:minHeight="60dp"
+                    android:textColor="@color/text_primary_on_dark" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:id="@+id/tvHospitalSearchStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/text_secondary_on_dark"
+                android:textSize="12sp"
+                android:visibility="gone" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilAreaName"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                        android:hint="@string/type_thana_upazila"
+                android:visibility="gone"
+                app:boxStrokeColor="@color/bio_green"
+                app:helperText="We will use a representative hospital pin from this area">
+                <AutoCompleteTextView
+                    android:id="@+id/etAreaName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:completionThreshold="2"
+                    android:inputType="textCapWords"
+                    android:minHeight="60dp"
+                    android:textColor="@color/text_primary_on_dark" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <FrameLayout
+                android:id="@+id/mapContainerRequest"
+                android:layout_width="match_parent"
+                android:layout_height="310dp"
+                android:layout_marginTop="14dp"
+                android:background="@color/surface_card"
+                android:elevation="10dp"
+                android:foreground="@drawable/bg_map_premium_frame">
+                <org.osmdroid.views.MapView
+                    android:id="@+id/mapRequest"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+                <View android:id="@+id/viewExactPulseOuter" android:layout_width="92dp" android:layout_height="92dp" android:layout_gravity="center" android:background="@drawable/bg_map_pulse_ring" android:visibility="gone" />
+                <View android:id="@+id/viewExactPulseInner" android:layout_width="58dp" android:layout_height="58dp" android:layout_gravity="center" android:background="@drawable/bg_map_pulse_ring" android:visibility="gone" />
+                <ImageView
+                    android:id="@+id/ivMapPinRequest"
+                    android:layout_width="38dp"
+                    android:layout_height="38dp"
+                    android:layout_gravity="center"
+                    android:layout_marginBottom="14dp"
+                    android:src="@drawable/ic_location"
+                    app:tint="@color/crimson_vitality" />
+                <TextView
+                    android:id="@+id/tvLocationStatusReq"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="top|start"
+                    android:layout_margin="10dp"
+                    android:background="@drawable/bg_location_status_pill"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="6dp"
+                    android:text="@string/choose_location_method"
+                    android:textColor="@color/bio_green"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+                <LinearLayout
+                    android:id="@+id/cardExactFacilityLocation"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:layout_margin="14dp"
+                    android:background="@drawable/bg_exact_location_card"
+                    android:orientation="vertical"
+                    android:padding="13dp"
+                    android:visibility="gone">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/location_pin_ready" android:textColor="@color/bio_green" android:textSize="10sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvExactFacilityName" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:ellipsize="end" android:maxLines="2" android:textColor="@color/text_primary_on_dark" android:textSize="14sp" android:textStyle="bold" />
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|start" android:layout_margin="6dp" android:background="#E6FFFFFF" android:padding="4dp" android:text="@string/openstreetmap_attribution" android:textColor="@color/text_primary_on_light" android:textSize="9sp" />
+            </FrameLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnOpenSelectedLocation"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:enabled="false"
+                android:text="@string/open_pin_maps"
+                android:textAllCaps="false"
+                app:icon="@drawable/ic_location"
+                app:iconTint="@color/bio_green"
+                app:strokeColor="@color/bio_green" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnStep2Next"
+                style="@style/Theme.RoktoBondhu.HeroButton"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:layout_marginTop="12dp"
+                android:text="@string/review_request" />
+        </LinearLayout>
+
+        <!-- STEP 3: final review -->
+        <LinearLayout
+            android:id="@+id/groupStep3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/review_before_broadcasting"
+                android:textColor="@color/text_primary_on_dark"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/nearby_donors_notified"
+                android:textColor="@color/text_secondary_on_dark"
+                android:textSize="13sp" />
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardBroadcastSummary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                app:cardBackgroundColor="@color/surface_card"
+                app:cardCornerRadius="24dp"
+                app:strokeColor="@color/divider"
+                app:strokeWidth="1dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/blood_needed" android:textColor="@color/text_secondary_on_dark" android:textSize="11sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvSummaryBloodGroup" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/crimson_vitality" android:textSize="30sp" android:textStyle="bold" tools:text="O+" />
+                    <TextView android:id="@+id/tvSummaryBags" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_primary_on_dark" android:textSize="15sp" tools:text="2 bags" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="15dp" android:background="@color/divider" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/summary_requesting_for" android:textColor="@color/text_secondary_on_dark" android:textSize="11sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvSummaryWho" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/text_primary_on_dark" android:textSize="17sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvSummaryAttendantLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="@string/hospital_contact" android:textColor="@color/text_secondary_on_dark" android:textSize="11sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvSummaryAttendant" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:textColor="@color/text_primary_on_dark" android:textSize="15sp" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="15dp" android:background="@color/divider" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hospital_and_location" android:textColor="@color/text_secondary_on_dark" android:textSize="11sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvSummaryHospital" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/text_primary_on_dark" android:textSize="17sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvSummaryLocation" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:textColor="@color/bio_green" android:textSize="13sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBroadcastNow"
+                style="@style/Theme.RoktoBondhu.HeroButton"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="18dp"
+                android:text="@string/broadcast_nearby_donors" />
+        </LinearLayout>
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="18dp"
+            android:indeterminateTint="@color/crimson_vitality"
+            android:visibility="gone" />
+        <TextView
+            android:id="@+id/tvError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_location_status_pill"
+            android:padding="12dp"
+            android:textColor="@color/emergency_amber"
+            android:textSize="13sp"
+            android:visibility="gone" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

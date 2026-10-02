@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RoktoBondhu</string>
+    <string name="brand_rokto">Rokto</string>
+    <string name="brand_bondhu">Bondhu</string>
+
+    <!-- Phone auth -->
+    <string name="phone_auth_title">Welcome to Rokto-Bondhu</string>
+    <string name="phone_auth_subtitle">Enter your phone number to continue</string>
+    <string name="phone_hint">+8801XXXXXXXXX</string>
+    <string name="send_otp">Send Code</string>
+    <string name="otp_title">Enter the code we sent you</string>
+    <string name="otp_hint">6-digit code</string>
+    <string name="verify_otp">Verify</string>
+
+    <!-- Register -->
+    <string name="register_title">Set up your profile</string>
+    <string name="full_name_hint">Full name</string>
+    <string name="select_blood_group">Select your blood group</string>
+    <string name="save_profile">Save &amp; Continue</string>
+    <string name="locating">Getting your location...</string>
+
+    <!-- Home -->
+    <string name="welcome_user_fmt">Hello, %1$s</string>
+    <string name="available">Available</string>
+    <string name="on_cooldown">On Cooldown</string>
+    <string name="emergency_request_title">EMERGENCY REQUEST</string>
+    <string name="emergency_request_subtitle">Tap to broadcast a blood request in 30 seconds</string>
+    <string name="request_blood_now">REQUEST BLOOD NOW</string>
+    <string name="active_broadcasts_near_you">Active Emergency Broadcasts Near You</string>
+    <string name="no_active_requests">No active requests near you right now</string>
+    <string name="i_can_donate">I WANT TO DONATE</string>
+    <string name="your_donor_card">YOUR DONOR CARD</string>
+    <string name="lives_impacted_fmt">%1$d Lives Impacted</string>
+    <string name="next_eligible_fmt">Next eligible: %1$d days</string>
+    <string name="eligible_now">Eligible now</string>
+
+    <!-- Home: Impact Dashboard redesign -->
+    <string name="welcome_back_fmt">Welcome back,\n%1$s</string>
+    <string name="active_donor">Active Donor</string>
+    <string name="your_impact_journey">YOUR IMPACT JOURNEY</string>
+    <string name="donations_to_next_milestone">Donations to\nnext milestone</string>
+    <string name="champion_donor_badge">Champion\nDonor Badge</string>
+    <string name="urgent_requests_near_you">Urgent Requests Near You</string>
+    <string name="view_all">View All</string>
+    <string name="community_pulse_fmt">Community Pulse (%1$s)</string>
+    <string name="stat_requests">Requests</string>
+    <string name="stat_donors">Donors</string>
+    <string name="stat_hospitals">Hospitals</string>
+    <string name="stat_lives_saved">Lives Saved</string>
+    <string name="find_blood_banks_title">Find Blood Banks &amp; Donation Centers</string>
+    <string name="find_blood_banks_subtitle">Locate centers near you</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_pulse">Pulse</string>
+    <string name="nav_profile">Profile</string>
+    <string name="respond">RESPOND</string>
+    <string name="coming_soon_toast">Coming soon</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="switch_language">বাংলা</string>
+    <string name="language_changed">Language changed</string>
+
+    <!-- Create request -->
+    <string name="create_request_title">Who needs blood?</string>
+    <string name="step_1_of_3">Step 1 of 3 - Blood Group</string>
+    <string name="step_2_of_3">Step 2 of 3 - Who needs blood?</string>
+    <string name="step_3_of_3">Step 3 of 4 - Location &amp; Proof</string>
+    <string name="step_4_of_4">Step 4 of 4 - Review &amp; Broadcast</string>
+    <string name="for_myself">Myself</string>
+    <string name="for_someone_else">Someone Else</string>
+    <string name="patient_name_hint">Patient name (optional)</string>
+    <string name="attendant_phone_hint">Attendant / contact phone at hospital</string>
+    <string name="hospital_name_hint">Hospital name</string>
+    <string name="next">NEXT</string>
+    <string name="broadcast_now">BROADCAST NOW</string>
+    <string name="use_my_location">Use my current location</string>
+
+    <!-- Create request: Step 4 review summary -->
+    <string name="summary_blood_group">BLOOD GROUP</string>
+    <string name="summary_bags_needed">BAGS NEEDED</string>
+    <string name="summary_requesting_for">REQUESTING FOR</string>
+    <string name="summary_attendant_phone">ATTENDANT PHONE</string>
+    <string name="summary_hospital">HOSPITAL</string>
+    <string name="summary_location">LOCATION</string>
+    <string name="summary_location_not_set">Not set yet</string>
+    <string name="summary_not_provided">Not provided</string>
+
+    <!-- Broadcast status -->
+    <string name="broadcasting_emergency">BROADCASTING EMERGENCY</string>
+    <string name="radar_searching_fmt">Radar Searching Radius: %1$d km</string>
+    <string name="donors_found_fmt">%1$d donors with %2$s found nearby</string>
+    <string name="waiting_for_donor">STATUS: Waiting for a donor to accept...</string>
+    <string name="matched_status">A donor has accepted your request!</string>
+
+    <!-- Match / call -->
+    <string name="match_found">MATCH FOUND!</string>
+    <string name="donor_on_the_way">A donor is on the way</string>
+    <string name="anonymous_donor">Anonymous Donor</string>
+    <string name="privacy_note">Your real number stays hidden. This call option expires once the donation is marked complete.</string>
+    <string name="in_app_call">CALL</string>
+    <string name="mark_completed">MARK AS COMPLETED</string>
+
+    <!-- Donor card -->
+    <string name="donor_card_title">ROKTO-BONDHU DIGITAL DONOR CARD</string>
+    <string name="level_bronze">Bronze Hero</string>
+    <string name="level_silver">Silver Hero</string>
+    <string name="level_gold">Gold Hero</string>
+    <string name="saved_lives_fmt">Saved %1$d lives across your district</string>
+    <string name="share_on_facebook">SHARE ON FACEBOOK</string>
+    <string name="openstreetmap_attribution">© OpenStreetMap contributors</string>
+    <string name="hospital_searching">Searching hospitals</string>
+    <string name="hospital_search_results_fmt">Search results: %1$d</string>
+    <string name="hospital_search_no_results">No hospitals found</string>
+    <string name="hospital_search_failed">Search unavailable — try again</string>
+    <string name="open_selected_location_maps">Open selected location in Google Maps</string>
+    <string name="trust_new_participant">New participant — limited interaction history</string>
+    <string name="trust_label_limited">Limited feedback</string>
+    <string name="trust_label_highly_trusted">Highly trusted</string>
+    <string name="trust_label_trusted">Trusted</string>
+    <string name="trust_label_building">Building trust</string>
+    <string name="trust_summary_fmt">%1$s · %2$d completed interactions · %3$d private ratings</string>
+    <string name="feedback_title">How was this interaction?</string>
+    <string name="feedback_optional_private">Optional and private. The other person cannot see your individual answers.</string>
+    <string name="feedback_respectful">They behaved respectfully</string>
+    <string name="feedback_clear_communication">They communicated clearly</string>
+    <string name="feedback_reliable">They appeared genuine and reliable</string>
+    <string name="feedback_interact_again">I would interact with this person again</string>
+    <string name="feedback_private_safety_concern">I have a private safety concern</string>
+    <string name="feedback_submit">SUBMIT FEEDBACK</string>
+    <string name="feedback_submitted">Feedback submitted privately</string>
+    <string name="feedback_submit_failed">Could not submit feedback</string>
+    <string name="skip_feedback_home">SKIP AND GO HOME</string>
+    <!-- Complete Compose home localization -->
+    <string name="home_brand_tagline">Your blood. Someone’s tomorrow.</string>
+    <string name="impact_and_insights">IMPACT &amp; INSIGHTS</string>
+    <string name="good_morning">Good morning,</string>
+    <string name="good_afternoon">Good afternoon,</string>
+    <string name="good_evening">Good evening,</string>
+    <string name="back">Back</string>
+    <string name="requests_near_you">REQUESTS NEAR YOU</string>
+    <string name="my_request_history">MY REQUEST HISTORY</string>
+    <string name="active_incoming_requests_fmt">%1$d active incoming requests</string>
+    <string name="total_requests_all_time_fmt">%1$d total requests · all time</string>
+    <string name="no_incoming_requests">No incoming blood requests right now</string>
+    <string name="history_empty_home">Your request history will appear here</string>
+    <string name="ready_for_next_update">We’ll keep this space ready for the next update.</string>
+    <string name="nearby_request">NEARBY REQUEST</string>
+    <string name="view_proof">VIEW PROOF</string>
+    <string name="open_live_request">OPEN LIVE REQUEST</string>
+    <string name="matched_waiting_counts_fmt">%1$d matched · %2$d waiting</string>
+    <string name="nothing_open">Nothing open</string>
+    <string name="tap_view_all">Tap to view all</string>
+    <string name="tap_live_status">Tap for live status</string>
+    <string name="tap_request_blood">Tap to request blood</string>
+    <string name="received_date_fmt">Received %1$s</string>
+    <string name="donated_date_fmt">Donated %1$s</string>
+    <string name="not_yet">Not yet</string>
+    <string name="no_requests_yet">No requests yet</string>
+    <string name="request_count_all_time_fmt">%1$d total requests, all time</string>
+    <string name="anonymous_request">Anonymous request</string>
+    <string name="urgent">URGENT</string>
+    <string name="no_short">NO</string>
+    <string name="near">NEAR</string>
+    <string name="you">YOU</string>
+    <string name="region_donors_fmt">%1$,d donors</string>
+    <string name="map_bangladesh">Map of Bangladesh</string>
+    <string name="unknown_location">Unknown location</string>
+    <string name="close_request_list">Close request list</string>
+    <string name="active_requests_count_fmt">%1$d active requests</string>
+    <string name="view_hospital_form">View hospital request form</string>
+    <string name="no_hospital_form">No hospital request form</string>
+    <string name="create_blood_request">Create a blood request</string>
+    <string name="distance_km_fmt">%1$.1f km away</string>
+    <string name="distance_unknown">Distance unknown</string>
+    <string name="need_bags_fmt">Need %1$d bags</string>
+    <string name="need_one_bag">Need 1 bag</string>
+    <string name="region_rangpur">RANGPUR</string>
+    <string name="region_rajshahi">RAJSHAHI</string>
+    <string name="region_mymensingh">MYMENSINGH</string>
+    <string name="region_sylhet">SYLHET</string>
+    <string name="region_dhaka">DHAKA</string>
+    <string name="region_khulna">KHULNA</string>
+    <string name="region_barishal">BARISHAL</string>
+    <string name="region_chattogram">CHATTOGRAM</string>
+    <!-- Blood request flow -->
+    <string name="find_right_donor_faster">Find the right donor, faster</string>
+    <string name="tailor_form_choice">We will tailor the form to your choice.</string>
+    <string name="saved_blood_group">YOUR SAVED BLOOD GROUP</string>
+    <string name="saved_group_auto_used">Used automatically for this request</string>
+    <string name="patient_name">Patient name</string>
+    <string name="hospital_contact_number">Hospital contact number</string>
+    <string name="patient_blood_group">Patient blood group</string>
+    <string name="number_of_bags">Number of bags</string>
+    <string name="attach_requisition_optional">Attach hospital requisition (optional)</string>
+    <string name="supported_document_types">PDF, JPG or PNG · maximum 10 MB</string>
+    <string name="continue_to_location">Continue to location</string>
+    <string name="where_is_patient">Where is the patient?</string>
+    <string name="choose_location_explanation">Choose one location method. You can review the pin before broadcasting.</string>
+    <string name="location_method_gps">Use my location · I am near the hospital</string>
+    <string name="location_method_hospital">Choose hospital from dropdown</string>
+    <string name="location_method_area">I don’t have the location · use thana/upazila</string>
+    <string name="hospital_search_instruction">Search and select the exact hospital from the verified directory.</string>
+    <string name="hospital_name">Hospital name</string>
+    <string name="type_thana_upazila">Type thana or upazila</string>
+    <string name="choose_location_method">Choose a location method</string>
+    <string name="location_pin_ready">LOCATION PIN READY</string>
+    <string name="open_pin_maps">Open pin in Google Maps</string>
+    <string name="review_request">Review request</string>
+    <string name="review_before_broadcasting">Review before broadcasting</string>
+    <string name="nearby_donors_notified">Nearby compatible donors will be notified immediately.</string>
+    <string name="blood_needed">BLOOD NEEDED</string>
+    <string name="hospital_contact">HOSPITAL CONTACT</string>
+    <string name="hospital_and_location">HOSPITAL &amp; LOCATION</string>
+    <string name="broadcast_nearby_donors">Broadcast to nearby donors</string>
+    <string name="step_details">Details</string><string name="step_location">Location</string><string name="step_review">Review</string>
+    <string name="step_of_three_fmt">STEP %1$d OF 3</string>
+    <string name="location_permission_option">Location permission is required for this option</string>
+    <string name="allow_location_or_choose">Allow location access, or choose a hospital/area instead</string>
+    <string name="saved_group_missing">Your saved blood group could not be loaded. Return home and try again.</string>
+    <string name="enter_hospital_contact">Enter the hospital contact number</string>
+    <string name="select_patient_group">Select the patient blood group</string>
+    <string name="bag_count_error">Enter a bag count between 1 and 20</string>
+    <string name="gps_method_help">GPS will place the map at your current position. Use this only when you are at or very near the hospital.</string>
+    <string name="hospital_method_help">Type at least 3 characters and select the exact hospital from the verified dropdown.</string>
+    <string name="area_method_help">Type and select the patient’s thana/upazila. A representative hospital pin from that area will be used.</string>
+    <string name="searching_verified_hospitals">Searching verified hospitals…</string>
+    <string name="no_verified_hospital">No verified hospital found. Try another name or choose the thana/upazila option.</string>
+    <string name="verified_results_fmt">%1$d verified results · select one</string>
+    <string name="hospital_search_unavailable">Hospital search unavailable · try again</string>
+    <string name="hospital_no_verified_pin">This hospital has no verified pin. Choose the thana/upazila option.</string>
+    <string name="exact_hospital_pin_fmt">Exact hospital pin · %1$s</string>
+    <string name="verified_hospital_selected">Verified hospital selected</string>
+    <string name="type_two_characters">Type at least 2 characters</string>
+    <string name="searching_areas">Searching thana/upazila suggestions…</string>
+    <string name="no_matching_area">No matching thana/upazila found</string>
+    <string name="area_suggestions_fmt">%1$d suggestions · tap one to select</string>
+    <string name="area_suggestions_unavailable">Area suggestions unavailable · check connection and try again</string>
+    <string name="area_suggestions_try_again">Area suggestions are unavailable · try again</string>
+    <string name="approximate_area_pin_fmt">Approximate %1$s pin</string>
+    <string name="getting_precise_gps">Getting precise GPS…</string>
+    <string name="requester_near_hospital">Requester confirmed being at or near the hospital</string>
+    <string name="current_gps_near_hospital">Current GPS · near hospital</string>
+    <string name="your_current_location">Your current location</string>
+    <string name="gps_unavailable">GPS unavailable</string>
+    <string name="gps_try_alternative">Turn on GPS and try again, or choose another location method</string>
+    <string name="no_area_selected">No thana/upazila selected</string>
+    <string name="no_area_selected_message">If none is selected from the list, the requester’s location will be selected as the patient’s location.</string>
+    <string name="ok">OK</string>
+    <string name="getting_requester_location">Getting requester’s current location…</string>
+    <string name="requester_location_for_patient">Patient location uses requester’s current location</string>
+    <string name="requester_location_used">Requester location used for patient</string>
+    <string name="requester_current_location">Requester’s current location</string>
+    <string name="could_not_get_location">Could not get your location. Select a thana/upazila or try again.</string>
+    <string name="map_pin_adjusted">Map pin adjusted · approximate</string>
+    <string name="custom_map_pin">Custom map pin</string>
+    <string name="review_approximate_pin">Review approximate pin in Google Maps</string>
+    <string name="select_verified_hospital">Select a verified hospital from the dropdown</string>
+    <string name="set_review_location">Set and review the hospital location</string>
+    <string name="bags_needed_fmt">%1$d bags needed</string>
+    <string name="myself_saved_group">Myself · saved blood group</string>
+    <string name="blood_group_missing">Blood group is missing</string>
+    <string name="location_missing">Location is missing</string>
+    <string name="session_expired_sign_in">Session expired · sign in again</string>
+    <string name="active_request_exists">Complete or revoke an active request before creating another.</string>
+    <string name="manage_requests">Manage requests</string><string name="go_back">Go back</string>
+</resources>

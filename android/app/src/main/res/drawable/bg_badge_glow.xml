@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Soft radial halo sitting behind the blood-group badge for a bit of
+     glow/depth; purely decorative. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <gradient
+        android:type="radial"
+        android:gradientRadius="32dp"
+        android:startColor="#66E63946"
+        android:endColor="#00E63946" />
+</shape>

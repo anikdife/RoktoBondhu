@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Deep translucent credential glass with crimson and emerald undertones. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="28dp" />
+    <gradient
+        android:type="linear"
+        android:angle="135"
+        android:startColor="#F51B3330"
+        android:centerColor="#F0181D28"
+        android:endColor="#F52B121B"
+        android:centerX="0.48" />
+</shape>

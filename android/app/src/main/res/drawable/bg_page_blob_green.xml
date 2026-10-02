@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Second soft color blob (green), positioned lower on the page for the
+     same glass-refraction effect; purely decorative. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <gradient
+        android:type="radial"
+        android:gradientRadius="160dp"
+        android:startColor="#3310B981"
+        android:endColor="#0010B981" />
+</shape>

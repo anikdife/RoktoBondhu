@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Full-bleed page background: a soft diagonal wash from a pale
+     bio-green tint at the top down to plain white, replacing the
+     wood-desk texture. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:type="linear"
+        android:angle="135"
+        android:startColor="#D9F3E7DC"
+        android:centerColor="#F6FBF8"
+        android:endColor="#FFFFFF"
+        android:centerX="0.45" />
+</shape>

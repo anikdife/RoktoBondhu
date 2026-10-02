@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Soft blurred-looking color blob sitting on the white page behind the
+     glass card, giving the frosted card something to visually "catch";
+     purely decorative. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <gradient
+        android:type="radial"
+        android:gradientRadius="150dp"
+        android:startColor="#40E63946"
+        android:endColor="#00E63946" />
+</shape>

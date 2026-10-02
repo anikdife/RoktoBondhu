@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gold glass pill for the donor's tier label (e.g. "Bronze Hero"),
+     brightened to pop against the dark card surface. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="20dp" />
+    <gradient
+        android:type="linear"
+        android:angle="45"
+        android:startColor="#59F5D98B"
+        android:endColor="#26D4AF6A" />
+    <stroke
+        android:width="1dp"
+        android:color="#80F5D98B" />
+</shape>

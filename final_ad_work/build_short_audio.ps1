@@ -1,0 +1,15 @@
+$ErrorActionPreference='Stop';$ff='C:\Users\anik_\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg.Essentials_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-8.1.1-essentials_build\bin\ffmpeg.exe';$out='C:\Users\anik_\Downloads\rokto\RoktoBondhu_Facebook_Short_22s_With_Audio.mp4'
+$f=@"
+[0:v]trim=0:3,setpts=PTS-STARTPTS,fps=30[v0];[0:a]atrim=0:3,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume=1.15[a0];
+[1:v]trim=2:5,setpts=PTS-STARTPTS,fps=30[v1];[1:a]atrim=2:5,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume=1.15[a1];
+[5:v]scale=864:1920,pad=1080:1920:108:0:0xf5f8ef,zoompan=z='1+1.3*on/44':x='max(0,860-iw/zoom/2)':y='max(0,1740-ih/zoom/2)':d=45:s=1080x1920:fps=30,trim=0:1.5,setpts=PTS-STARTPTS[v2];anullsrc=r=48000:cl=stereo:d=1.5[a2];
+[6:v]scale=864:1920,pad=1080:1920:108:0:0x0d162b,trim=0:2,setpts=PTS-STARTPTS,fps=30[v3];[6:a]atrim=0:2,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[a3];
+[2:v]trim=1.8:5.3,setpts=PTS-STARTPTS,fps=30[v4];[2:a]atrim=1.8:5.3,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume=1.05[a4];
+[7:v]trim=8.9:10.9,setpts=PTS-STARTPTS,scale=864:1920,pad=1080:1920:108:0:0x0d162b,fps=30[v5];[7:a]atrim=8.9:10.9,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[a5];
+[3:v]trim=3:6,setpts=PTS-STARTPTS,fps=30[v6];[3:a]atrim=3:6,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume=1.12[a6];
+color=0xf7f8f2:s=1080x1920:d=4:r=30[bg];[8:v]scale=620:620,colorkey=0xebebeb:0.18:0.1[lg];[bg][lg]overlay=(W-w)/2:340[v7];anullsrc=r=48000:cl=stereo:d=4[a7];
+[v0][a0][v1][a1][v2][a2][v3][a3][v4][a4][v5][a5][v6][a6][v7][a7]concat=n=8:v=1:a=1[vc][dialog];[vc]ass='C\:/Users/anik_/Downloads/rokto/final_ad_work/short_copy.ass'[vo];
+sine=f=52:d=22:r=48000,volume=0.018,afade=t=in:d=0.5,afade=t=out:st=19:d=3[m1];sine=f=104:d=22:r=48000,volume=0.006,afade=t=in:d=3,afade=t=out:st=19:d=3[m2];anoisesrc=color=pink:d=0.4:r=48000,highpass=f=800,volume=0.035,adelay=5900,pan=stereo|c0=c0|c1=c0[w];sine=f=980:d=0.18:r=48000,volume=0.12,adelay=9400,pan=stereo|c0=c0|c1=c0[n1];sine=f=1480:d=0.26:r=48000,volume=0.08,adelay=9500,pan=stereo|c0=c0|c1=c0[n2];sine=f=440:d=3:r=48000,volume=0.035,afade=t=in:d=0.4,afade=t=out:st=1.5:d=1.5,adelay=18000,pan=stereo|c0=c0|c1=c0[ch];[dialog][m1][m2][w][n1][n2][ch]amix=7:normalize=0,alimiter=0.9[ao]
+"@
+& $ff -y -i 'C:\Users\anik_\Downloads\clip 1 for roktobondhu.mp4' -i 'C:\Users\anik_\Downloads\clip 2.2 for roktobondhu.mp4' -i 'C:\Users\anik_\Downloads\clip 3 for roktobondhu.mp4' -i 'C:\Users\anik_\Downloads\clip 4 for roktobondhu.mp4' -i 'C:\Users\anik_\Downloads\clip 5 for roktobondhu.mp4' -loop 1 -t 2 -i 'C:\Users\anik_\Downloads\home.png' -i 'C:\Users\anik_\Downloads\broadcasting.webm' -i 'C:\Users\anik_\Downloads\request received.webm' -loop 1 -t 4 -i 'C:\Users\anik_\Downloads\rokto\RoktoBondhu-logo.png' -filter_complex $f -map '[vo]' -map '[ao]' -t 22 -r 30 -c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart $out
+if($LASTEXITCODE-ne 0){exit $LASTEXITCODE}

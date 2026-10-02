@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Rokto-Bondhu brand mark: a crimson blood-drop with a white heartbeat
+     line on a transparent canvas. Flat fills only
+     (no gradient tag); minSdk is 23 and vector-drawable gradients only
+     render reliably from API 24 onward, and this same file is used
+     directly as android:icon/roundIcon in the manifest as well as the
+     on-screen logo in PhoneAuthActivity, so it needs to render correctly
+     everywhere. The fuller gradient version of this mark lives in
+     HomeScreen.kt's BrandMark(), drawn with Compose (no API-level
+     concern there). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:fillColor="#E63946"
+        android:pathData="M54,22.2C54,22.2 31.8,52.4 31.8,63.5A22.2,22.2 0,0,0 76.2,63.5C76.2,52.4 54,22.2 54,22.2Z" />    <path
+        android:fillColor="#47FFFFFF"
+        android:pathData="M43.1,32.2C39.2,36.1 36.5,42.2 37.9,47.1C38.8,50.2 41,51.6 43.2,50.2C46.5,48.1 48.4,41.1 47.2,36.1C46.5,33.1 44.9,30.4 43.1,32.2Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M37.3,73.4L43.7,73.4L46.9,68L50.8,78.8L54.8,71.2L58,73.4L70.7,73.4" />
+</vector>

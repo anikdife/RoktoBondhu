@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Dialogue,Nirmala UI,58,&H00FFFFFF,&H0,&H00120812,&HA0000000,-1,0,0,0,100,100,0,0,1,4,2,2,65,65,185,1
+Style: Accent,Nirmala UI,62,&H004554FF,&H0,&H00120812,&HA0000000,-1,0,0,0,100,100,0,0,1,4,2,2,65,65,185,1
+Style: Info,Nirmala UI,43,&H00FFFFFF,&H0,&H00120812,&HA0000000,-1,0,0,0,100,100,0,0,1,3,1,5,70,70,0,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 3,0:00:00.30,0:00:03.80,Dialogue,,0,0,0,,{\fad(150,180)}“ভাই, জরুরি A+ রক্ত দরকার… কেউ আছেন?”
+Dialogue: 3,0:00:03.90,0:00:06.30,Accent,,0,0,0,,{\fad(150,180)}“টেনশন করবেন না—রক্তবন্ধু আছে।”
+Dialogue: 3,0:00:06.40,0:00:08.40,Dialogue,,0,0,0,,{\fad(120,160)}এক ট্যাপে শুরু করুন
+Dialogue: 3,0:00:08.40,0:00:11.20,Dialogue,,0,0,0,,{\fad(120,160)}রক্তের গ্রুপ ও প্রয়োজন লিখুন
+Dialogue: 3,0:00:11.20,0:00:14.10,Dialogue,,0,0,0,,{\fad(120,160)}হাসপাতালের সঠিক লোকেশন দিন
+Dialogue: 3,0:00:14.10,0:00:16.70,Accent,,0,0,0,,{\fad(120,160)}অনুরোধ পৌঁছে যাবে কাছের রক্তদাতাদের কাছে
+Dialogue: 3,0:00:16.80,0:00:20.20,Dialogue,,0,0,0,,{\fad(120,160)}একটি নোটিফিকেশন। একটি সম্ভাবনা।
+Dialogue: 3,0:00:20.20,0:00:23.10,Accent,,0,0,0,,{\fad(120,160)}রক্তদাতা অনুরোধটি পেলেন
+Dialogue: 3,0:00:23.10,0:00:26.20,Dialogue,,0,0,0,,{\fad(120,160)}নিরাপদ ইন-অ্যাপ কলে কথা বলুন
+Dialogue: 3,0:00:26.20,0:00:30.20,Dialogue,,0,0,0,,{\fad(120,160)}“প্রিয় রক্তদাতা, আপনার নম্বর গোপন থাকবে।\Nরক্তদানের পর কল লিংকটি মুছে যাবে।”
+Dialogue: 5,0:00:30.20,0:00:35.00,Info,,0,0,0,,{\fad(180,0)\pos(540,1180)}দ্রুত অনুরোধ  •  কাছের রক্তদাতা  •  গোপন ইন-অ্যাপ কল
+Dialogue: 5,0:00:31.10,0:00:35.00,Accent,,0,0,0,,{\fad(180,0)\pos(540,1340)}আজই ডাউনলোড করুন

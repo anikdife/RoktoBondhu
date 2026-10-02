@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Solid gradient circular icon badge for the community-contribution
+     stat row. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <gradient
+        android:type="linear"
+        android:angle="135"
+        android:startColor="#34D399"
+        android:endColor="#0E9370" />
+    <stroke
+        android:width="1dp"
+        android:color="#59FFFFFF" />
+</shape>

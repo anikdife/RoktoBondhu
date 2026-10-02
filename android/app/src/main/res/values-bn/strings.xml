@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">রক্তবন্ধু</string>
+    <string name="brand_rokto">রক্ত</string>
+    <string name="brand_bondhu">বন্ধু</string>
+    <string name="phone_auth_title">রক্তবন্ধুতে স্বাগতম</string>
+    <string name="phone_auth_subtitle">এগিয়ে যেতে আপনার মোবাইল নম্বর লিখুন</string>
+    <string name="phone_hint">+৮৮০১XXXXXXXXX</string>
+    <string name="send_otp">কোড পাঠান</string>
+    <string name="otp_title">আপনাকে পাঠানো কোডটি লিখুন</string>
+    <string name="otp_hint">৬ সংখ্যার কোড</string>
+    <string name="verify_otp">যাচাই করুন</string>
+    <string name="register_title">আপনার প্রোফাইল তৈরি করুন</string>
+    <string name="full_name_hint">পূর্ণ নাম</string>
+    <string name="select_blood_group">রক্তের গ্রুপ নির্বাচন করুন</string>
+    <string name="save_profile">সংরক্ষণ করে এগিয়ে যান</string>
+    <string name="locating">আপনার অবস্থান নির্ণয় করা হচ্ছে…</string>
+    <string name="welcome_user_fmt">হ্যালো, %1$s</string>
+    <string name="available">উপলভ্য</string>
+    <string name="on_cooldown">এখনও বিরতিতে</string>
+    <string name="emergency_request_title">জরুরি রক্তের অনুরোধ</string>
+    <string name="emergency_request_subtitle">৩০ সেকেন্ডে রক্তের অনুরোধ সম্প্রচার করতে স্পর্শ করুন</string>
+    <string name="request_blood_now">এখনই রক্তের অনুরোধ করুন</string>
+    <string name="active_broadcasts_near_you">আপনার কাছাকাছি সক্রিয় জরুরি অনুরোধ</string>
+    <string name="no_active_requests">এখন আপনার কাছাকাছি কোনো সক্রিয় অনুরোধ নেই</string>
+    <string name="i_can_donate">আমি রক্ত দিতে চাই</string>
+    <string name="your_donor_card">আপনার ডোনার কার্ড</string>
+    <string name="lives_impacted_fmt">%1$d জনের জীবনে প্রভাব</string>
+    <string name="next_eligible_fmt">আবার দিতে পারবেন: %1$d দিন পর</string>
+    <string name="eligible_now">এখন রক্ত দিতে পারেন</string>
+    <string name="welcome_back_fmt">আবার স্বাগতম,\n%1$s</string>
+    <string name="active_donor">সক্রিয় রক্তদাতা</string>
+    <string name="your_impact_journey">আপনার অবদানের যাত্রা</string>
+    <string name="donations_to_next_milestone">পরবর্তী মাইলফলকে\nযেতে দান বাকি</string>
+    <string name="champion_donor_badge">চ্যাম্পিয়ন\nডোনার ব্যাজ</string>
+    <string name="urgent_requests_near_you">আপনার কাছাকাছি জরুরি অনুরোধ</string>
+    <string name="view_all">সব দেখুন</string>
+    <string name="community_pulse_fmt">কমিউনিটি পালস (%1$s)</string>
+    <string name="stat_requests">অনুরোধ</string>
+    <string name="stat_donors">রক্তদাতা</string>
+    <string name="stat_hospitals">হাসপাতাল</string>
+    <string name="stat_lives_saved">জীবন রক্ষা</string>
+    <string name="find_blood_banks_title">ব্লাড ব্যাংক ও রক্তদান কেন্দ্র খুঁজুন</string>
+    <string name="find_blood_banks_subtitle">কাছাকাছি কেন্দ্র খুঁজে নিন</string>
+    <string name="nav_home">হোম</string><string name="nav_map">মানচিত্র</string><string name="nav_pulse">পালস</string><string name="nav_profile">প্রোফাইল</string>
+    <string name="respond">সাড়া দিন</string><string name="coming_soon_toast">শিগগিরই আসছে</string><string name="sign_out">সাইন আউট</string>
+    <string name="switch_language">English</string><string name="language_changed">ভাষা পরিবর্তন হয়েছে</string>
+    <string name="create_request_title">কার রক্ত প্রয়োজন?</string>
+    <string name="step_1_of_3">ধাপ ১/৩ - রক্তের গ্রুপ</string><string name="step_2_of_3">ধাপ ২/৩ - কার রক্ত প্রয়োজন?</string><string name="step_3_of_3">ধাপ ৩/৪ - স্থান ও প্রমাণপত্র</string><string name="step_4_of_4">ধাপ ৪/৪ - পর্যালোচনা ও সম্প্রচার</string>
+    <string name="for_myself">আমার জন্য</string><string name="for_someone_else">অন্য কারও জন্য</string>
+    <string name="patient_name_hint">রোগীর নাম (ঐচ্ছিক)</string><string name="attendant_phone_hint">হাসপাতালে থাকা স্বজনের মোবাইল নম্বর</string><string name="hospital_name_hint">হাসপাতালের নাম</string>
+    <string name="next">পরবর্তী</string><string name="broadcast_now">এখনই সম্প্রচার করুন</string><string name="use_my_location">আমার বর্তমান অবস্থান ব্যবহার করুন</string>
+    <string name="summary_blood_group">রক্তের গ্রুপ</string><string name="summary_bags_needed">প্রয়োজনীয় ব্যাগ</string><string name="summary_requesting_for">যার জন্য অনুরোধ</string><string name="summary_attendant_phone">স্বজনের মোবাইল নম্বর</string><string name="summary_hospital">হাসপাতাল</string><string name="summary_location">অবস্থান</string><string name="summary_location_not_set">এখনও নির্ধারিত হয়নি</string><string name="summary_not_provided">দেওয়া হয়নি</string>
+    <string name="broadcasting_emergency">জরুরি অনুরোধ সম্প্রচার হচ্ছে</string><string name="radar_searching_fmt">অনুসন্ধানের ব্যাসার্ধ: %1$d কিমি</string><string name="donors_found_fmt">কাছাকাছি %2$s গ্রুপের %1$d জন রক্তদাতা পাওয়া গেছে</string><string name="waiting_for_donor">অবস্থা: একজন রক্তদাতার সাড়ার অপেক্ষায়…</string><string name="matched_status">একজন রক্তদাতা আপনার অনুরোধ গ্রহণ করেছেন!</string>
+    <string name="match_found">মিল পাওয়া গেছে!</string><string name="donor_on_the_way">একজন রক্তদাতা আসছেন</string><string name="anonymous_donor">অজ্ঞাত রক্তদাতা</string><string name="privacy_note">আপনার আসল নম্বর গোপন থাকবে। রক্তদান সম্পন্ন হলে কলের সুবিধাটি বন্ধ হবে।</string><string name="in_app_call">কল করুন</string><string name="mark_completed">সম্পন্ন হিসেবে চিহ্নিত করুন</string>
+    <string name="donor_card_title">রক্তবন্ধু ডিজিটাল ডোনার কার্ড</string><string name="level_bronze">ব্রোঞ্জ হিরো</string><string name="level_silver">সিলভার হিরো</string><string name="level_gold">গোল্ড হিরো</string><string name="saved_lives_fmt">আপনার জেলায় %1$dটি জীবন রক্ষায় অবদান</string><string name="share_on_facebook">ফেসবুকে শেয়ার করুন</string><string name="openstreetmap_attribution">© OpenStreetMap contributors</string>
+
+    <string name="welcome_to">স্বাগতম</string><string name="brand_tagline">“আপনার সামান্য দান। কারও জন্য আজীবন আশীর্বাদ।”</string><string name="brand_punchline">আপনার রক্ত। কারও আগামীকাল।</string>
+    <string name="notifying_nearby_donors">কাছাকাছি রক্তদাতাদের জানানো হচ্ছে…</string><string name="revoke_request">অনুরোধ বাতিল করুন</string><string name="back_to_home">হোমে ফিরুন</string>
+    <string name="mute">মিউট</string><string name="speaker">স্পিকার</string><string name="hang_up">কল শেষ করুন</string><string name="connected_for_donation">রক্তদানের জন্য সংযুক্ত</string><string name="agreed_proceed">সম্মত — এগিয়ে যান</string><string name="donor_complete">রক্তদাতা • সম্পন্ন</string><string name="receiver_complete">গ্রহীতা • সম্পন্ন</string><string name="couldnt_agree_reopen">সম্মতি হয়নি — অনুরোধ আবার চালু করুন</string>
+    <string name="create_emergency_request">জরুরি রক্তের অনুরোধ তৈরি করুন</string><string name="go_to_home">হোমে যান</string><string name="attach_hospital_form">হাসপাতালের অনুরোধপত্র যুক্ত করুন</string><string name="attachment_help">ঐচ্ছিক · PDF, JPEG বা PNG · সর্বোচ্চ ১০ এমবি</string><string name="bags_needed">কত ব্যাগ প্রয়োজন</string>
+    <string name="good_day_hero">শুভ দিন,\nহিরো!</string><string name="verified_donor_identity">আপনার যাচাইকৃত রক্তদাতা পরিচয়</string><string name="verified_donor">যাচাইকৃত রক্তদাতা</string><string name="ready_to_save_life">জীবন বাঁচাতে প্রস্তুত</string><string name="donations">রক্তদান</string><string name="impact">অবদান</string><string name="donation_readiness">রক্তদানের প্রস্তুতি</string><string name="verified_footer">✓\nযাচাইকৃত</string><string name="donor_footer">♦\nরক্তদাতা</string><string name="impact_footer">♥\nঅবদান</string><string name="member_footer">RB\nসদস্য</string>
+    <string name="revoke_dialog_title">এই রক্তের অনুরোধ বাতিল করবেন?</string><string name="revoke_dialog_message">এতে সম্প্রচার স্থায়ীভাবে বন্ধ হবে এবং অনুরোধ ও হাসপাতালের নথি মুছে যাবে। এটি ফিরিয়ে আনা যাবে না।</string><string name="cancel">বাতিল</string><string name="session_expired">সেশন শেষ হয়েছে — আবার সাইন ইন করুন</string><string name="request_revoked">রক্তের অনুরোধ বাতিল হয়েছে</string><string name="revoke_failed">অনুরোধ বাতিল করা যায়নি</string>
+    <string name="request_expired">অনুরোধের সময় শেষ</string><string name="broadcast_ended">দুই ঘণ্টার সম্প্রচার শেষ হয়েছে</string><string name="expired_request_help">এখন আর কোনো রক্তদাতা এই অনুরোধে সাড়া দিতে পারবেন না। এখনও রক্ত প্রয়োজন হলে নতুন অনুরোধ করুন।</string><string name="broadcast_remaining_fmt">রক্তদাতার অপেক্ষায় · %1$s বাকি</string>
+    <string name="approximate_default_location">আনুমানিক অবস্থান ব্যবহার করা হচ্ছে</string><string name="hospital_location_selected">হাসপাতালের সঠিক অবস্থান নির্বাচিত — মানচিত্র সেখানে নেওয়া হয়েছে</string><string name="location_set_adjust">অবস্থান নির্ধারিত — মানচিত্র টেনে ঠিক করুন</string><string name="location_captured_adjust">অবস্থান পাওয়া গেছে — মানচিত্র টেনে ঠিক করুন</string><string name="location_failed_adjust">নির্ভুল অবস্থান পাওয়া যায়নি — মানচিত্রে স্থান নির্ধারণ করুন</string><string name="default_location_adjust">আনুমানিক অবস্থান ব্যবহৃত হচ্ছে — মানচিত্রে স্থান নির্ধারণ করুন</string>
+    <string name="file_too_large">ফাইলটি ১০ এমবির বেশি</string><string name="uploading_file_fmt">%1$s আপলোড হচ্ছে…</string><string name="file_uploaded_fmt">✓ %1$s আপলোড হয়েছে</string><string name="replace_request_form">অনুরোধপত্র পরিবর্তন করুন</string><string name="upload_failed">আপলোড ব্যর্থ — আবার চেষ্টা করুন</string>
+    <string name="select_blood_group_error">রক্তের গ্রুপ নির্বাচন করুন</string><string name="enter_patient_name">রোগীর নাম লিখুন</string><string name="enter_attendant_number">হাসপাতালে থাকা স্বজনের নম্বর লিখুন</string><string name="voice_unavailable">এই ডিভাইসে ভয়েস ইনপুট নেই</string><string name="enter_hospital_name">হাসপাতালের নাম লিখুন</string><string name="complete_patient_details">আগে রোগী ও স্বজনের তথ্য সম্পূর্ণ করুন</string><string name="broadcast_failed">অনুরোধ সম্প্রচার করা যায়নি — আবার চেষ্টা করুন</string>
+    <string name="active_limit_title">ইতিমধ্যে ২টি সক্রিয় অনুরোধ আছে</string><string name="active_limit_message">নতুন অনুরোধের আগে একটি সক্রিয় অনুরোধ সম্পন্ন বা বাতিল করুন।</string><string name="okay">ঠিক আছে</string><string name="enter_full_name">আপনার পূর্ণ নাম লিখুন</string><string name="profile_save_failed">প্রোফাইল সংরক্ষণ করা যায়নি — আবার চেষ্টা করুন</string>
+    <string name="phone_validation_error">দেশের কোডসহ নম্বর লিখুন, যেমন +৮৮০১XXXXXXXXX</string><string name="otp_validation_error">প্রাপ্ত কোডটি লিখুন</string><string name="session_verify_failed">সেশন যাচাই করা যায়নি — আবার চেষ্টা করুন</string><string name="generic_try_again">কিছু সমস্যা হয়েছে — আবার চেষ্টা করুন</string>
+    <string name="no_request_form">হাসপাতালের কোনো অনুরোধপত্র যুক্ত নেই</string><string name="open_form_failed">হাসপাতালের নথি খোলা যায়নি</string><string name="safety_check_title">দ্রুত রক্তদাতা নিরাপত্তা যাচাই</string><string name="safety_check_message">সাড়া দেওয়ার আগে প্রতিটি বিষয় নিশ্চিত করুন। এটি হাসপাতালের চিকিৎসা যাচাইয়ের বিকল্প নয়।</string><string name="not_now">এখন নয়</string><string name="confirm_respond">নিশ্চিত করে সাড়া দিন</string><string name="accept_failed">অনুরোধ গ্রহণ করা যায়নি</string>
+    <string name="delete_account_title">অ্যাকাউন্ট স্থায়ীভাবে মুছবেন?</string><string name="delete_account_message">এতে আপনার প্রোফাইল, অনুরোধ, আপলোড করা নথি, রক্তদানের ইতিহাস ও সক্রিয় সংযোগ স্থায়ীভাবে মুছে যাবে। এটি ফিরিয়ে আনা যাবে না।</string><string name="delete_account">অ্যাকাউন্ট মুছুন</string><string name="delete_account_failed">অ্যাকাউন্ট মুছতে ব্যর্থ</string><string name="privacy_policy">গোপনীয়তা নীতি</string>
+    <string name="my_donor_card">আমার ডোনার কার্ড</string><string name="my_impact">আমার অবদান</string><string name="community_impact">কমিউনিটির অবদান</string><string name="impact_insights">অবদান ও তথ্য</string><string name="donor_default_name">রক্তদাতা</string><string name="unavailable">অনুপলভ্য</string>
+    <string name="my_blood_requests">আমার রক্তের অনুরোধ</string><string name="attention">মনোযোগ</string><string name="active">সক্রিয়</string><string name="total">মোট</string><string name="all_time">সর্বমোট</string><string name="open_active_requests">সক্রিয় অনুরোধ খুলুন</string><string name="active_requests">সক্রিয় অনুরোধ</string><string name="matched_waiting_fmt">%1$dটি মিলেছে • %2$dটি অপেক্ষায়</string><string name="hospital_not_specified">হাসপাতাল উল্লেখ করা হয়নি</string><string name="donor_connected">রক্তদাতা সংযুক্ত</string><string name="waiting_for_donor_short">রক্তদাতার অপেক্ষায়</string>
+    <string name="requests_history">অনুরোধের ইতিহাস</string><string name="request_history_empty">আপনার অনুরোধের ইতিহাস এখানে দেখা যাবে</string><string name="requester">অনুরোধকারী</string><string name="group">গ্রুপ</string><string name="date">তারিখ</string><string name="status">অবস্থা</string><string name="your_impact_journey_title">আপনার অবদানের যাত্রা</string><string name="champion_badge">চ্যাম্পিয়ন\nডোনার ব্যাজ</string>
+    <string name="request_form_read_only">হাসপাতালের অনুরোধপত্র • শুধু দেখা যাবে</string><string name="emergency_channel_name">জরুরি রক্তের অনুরোধ</string><string name="emergency_channel_description">কাছাকাছি কারও আপনার রক্তের গ্রুপ প্রয়োজন হলে সতর্কতা</string><string name="donor_level_fmt">★ %1$s</string><string name="donated_times_fmt">রক্তদান: %1$d বার</string>
+    <string name="availability_update_failed">উপলভ্যতার অবস্থা আপডেট করা যায়নি</string>
+    <string name="safety_90_days">গত ৯০ দিনের মধ্যে আমি রক্তদান করিনি</string>
+    <string name="safety_feeling_well">বর্তমানে আমার জ্বর, সংক্রমণ নেই এবং আমি অসুস্থ বোধ করছি না</string>
+    <string name="safety_disclose_health">ওষুধ, সাম্প্রতিক অস্ত্রোপচার, ট্যাটু, গর্ভাবস্থা বা অন্য স্বাস্থ্য-তথ্য হাসপাতালের কর্মীদের জানাব</string>
+    <string name="safety_checked_form">সংযুক্ত হাসপাতালের রক্তের অনুরোধপত্রটি আমি পরীক্ষা করেছি</string>
+    <string name="safety_no_form">আমি বুঝেছি যে হাসপাতালের কোনো অনুরোধপত্র সংযুক্ত নেই</string>
+    <string name="safety_hospital_decides">আমি বুঝেছি যে চূড়ান্ত যোগ্যতার সিদ্ধান্ত হাসপাতালের পেশাজীবীরা নেবেন</string>
+    <string name="delete_permanently">স্থায়ীভাবে মুছুন</string>
+    <string name="account_deleted">আপনার অ্যাকাউন্ট ও তথ্য মুছে ফেলা হয়েছে</string>
+    <string name="account_data_deleted_cleanup">আপনার অ্যাপের তথ্য মুছে ফেলা হয়েছে। সাইন-ইন পরিষ্কার করতে আবার লগইন করুন: %1$s</string>
+    <string name="phone_auth_configuration_error">ফোন যাচাইকরণ সাময়িকভাবে অনুপলভ্য। কিছুক্ষণ পর আবার চেষ্টা করুন।</string>
+    <string name="facility_location_needs_confirmation">সঠিক অবস্থান পাওয়া যায়নি। মানচিত্রটি %1$s এলাকায় নিয়ে হাসপাতালের ওপর পিন বসান।</string>
+    <string name="facility_area_fallback">সংশ্লিষ্ট হাসপাতাল এলাকা</string>
+    <string name="hospital_searching">হাসপাতাল খোঁজা হচ্ছে</string>
+    <string name="hospital_search_results_fmt">অনুসন্ধানের ফলাফল: %1$d</string>
+    <string name="hospital_search_no_results">কোনো হাসপাতাল পাওয়া যায়নি</string>
+    <string name="hospital_search_failed">অনুসন্ধান করা যাচ্ছে না — আবার চেষ্টা করুন</string>
+    <string name="exact_facility_location">✓  হাসপাতালের সঠিক অবস্থান</string>
+
+    <string name="donor_status_prompt">রিসিভারকে জানান আপনি কোথায় আছেন (ঐচ্ছিক)</string>
+    <string name="status_nearby">কাছাকাছি</string><string name="status_on_the_way">আসছি</string><string name="status_still_far">এখনও দূরে</string>
+    <string name="eta_optional_label">আনুমানিক সময় (ঐচ্ছিক)</string>
+    <string name="eta_5_min">৫ মিনিট</string><string name="eta_15_min">১৫ মিনিট</string><string name="eta_30_min">৩০ মিনিট</string><string name="eta_60_min">১ ঘণ্টা</string>
+    <string name="send_status_update">আপডেট পাঠান</string>
+    <string name="donor_status_sent_toast">রিসিভারকে আপডেট পাঠানো হয়েছে</string>
+    <string name="donor_status_send_failed">আপডেট পাঠানো যায়নি</string>
+    <string name="receiver_status_label">রক্তদাতার অবস্থা</string>
+    <string name="receiver_status_eta_fmt">আনুমানিক সময়: %1$d মিনিট</string>
+    <string name="trust_new_participant">নতুন অংশগ্রহণকারী — যোগাযোগের ইতিহাস সীমিত</string>
+    <string name="trust_label_limited">সীমিত মতামত</string>
+    <string name="trust_label_highly_trusted">অত্যন্ত বিশ্বস্ত</string>
+    <string name="trust_label_trusted">বিশ্বস্ত</string>
+    <string name="trust_label_building">বিশ্বাস তৈরি হচ্ছে</string>
+    <string name="trust_summary_fmt">%1$s · %2$dটি সম্পন্ন যোগাযোগ · %3$dটি ব্যক্তিগত মতামত</string>
+    <string name="feedback_title">এই যোগাযোগটি কেমন ছিল?</string>
+    <string name="feedback_optional_private">ঐচ্ছিক ও ব্যক্তিগত। অন্য ব্যক্তি আপনার আলাদা উত্তরগুলো দেখতে পারবেন না।</string>
+    <string name="feedback_respectful">তিনি সম্মানজনক আচরণ করেছেন</string>
+    <string name="feedback_clear_communication">তিনি পরিষ্কারভাবে যোগাযোগ করেছেন</string>
+    <string name="feedback_reliable">তাঁকে সত্যিকারের ও নির্ভরযোগ্য মনে হয়েছে</string>
+    <string name="feedback_interact_again">আমি এই ব্যক্তির সঙ্গে আবার যোগাযোগ করব</string>
+    <string name="feedback_private_safety_concern">আমার একটি ব্যক্তিগত নিরাপত্তা উদ্বেগ আছে</string>
+    <string name="feedback_submit">মতামত জমা দিন</string>
+    <string name="feedback_submitted">মতামত ব্যক্তিগতভাবে জমা হয়েছে</string>
+    <string name="feedback_submit_failed">মতামত জমা দেওয়া যায়নি</string>
+    <string name="skip_feedback_home">এড়িয়ে হোমে যান</string>
+    <string name="donor_status_prompt_title">আপনার যাত্রার অবস্থা জানান</string>
+    <string name="donor_status_prompt_subtitle">ঐচ্ছিক · কোনো অবস্থায় ট্যাপ করলে সঙ্গে সঙ্গে গ্রহীতার কাছে যাবে</string>
+    <string name="donor_status_instant_hint">প্রয়োজন হলে আগে আনুমানিক সময় বাছুন, তারপর অবস্থায় ট্যাপ করুন</string>
+    <string name="donor_status_sending">আপনার আপডেট পাঠানো হচ্ছে…</string>
+    <string name="donor_status_sent_instantly">আপডেট পৌঁছেছে · যেকোনো সময় অন্যটি বাছতে পারেন</string>
+    <string name="update_my_location">আমার অবস্থান হালনাগাদ করুন</string>
+    <string name="updating_location">আপনার বর্তমান অবস্থান নেওয়া হচ্ছে…</string>
+    <string name="location_updated">আপনার অবস্থান হালনাগাদ হয়েছে</string>
+    <string name="location_update_failed">অবস্থান হালনাগাদ করা যায়নি — আবার চেষ্টা করুন</string>
+    <string name="location_unavailable">বর্তমান অবস্থান পাওয়া যায়নি — GPS চালু করে আবার চেষ্টা করুন</string>
+    <string name="location_permission_required">অবস্থান হালনাগাদ করতে লোকেশন অনুমতি প্রয়োজন</string>
+    <!-- Complete Compose home localization -->
+    <string name="home_brand_tagline">আপনার রক্ত। কারও আগামীকাল।</string>
+    <string name="impact_and_insights">অবদান ও তথ্য</string>
+    <string name="good_morning">সুপ্রভাত,</string>
+    <string name="good_afternoon">শুভ অপরাহ্ণ,</string>
+    <string name="good_evening">শুভ সন্ধ্যা,</string>
+    <string name="back">ফিরে যান</string>
+    <string name="requests_near_you">আপনার কাছাকাছি অনুরোধ</string>
+    <string name="my_request_history">আমার অনুরোধের ইতিহাস</string>
+    <string name="active_incoming_requests_fmt">%1$dটি সক্রিয় অনুরোধ</string>
+    <string name="total_requests_all_time_fmt">সর্বমোট %1$dটি অনুরোধ</string>
+    <string name="no_incoming_requests">এই মুহূর্তে কোনো রক্তের অনুরোধ নেই</string>
+    <string name="history_empty_home">আপনার অনুরোধের ইতিহাস এখানে দেখা যাবে</string>
+    <string name="ready_for_next_update">পরবর্তী তথ্যের জন্য এই স্থানটি প্রস্তুত থাকবে।</string>
+    <string name="nearby_request">কাছাকাছি অনুরোধ</string>
+    <string name="view_proof">প্রমাণপত্র দেখুন</string>
+    <string name="open_live_request">সক্রিয় অনুরোধ খুলুন</string>
+    <string name="matched_waiting_counts_fmt">%1$dটি মিলেছে · %2$dটি অপেক্ষায়</string>
+    <string name="nothing_open">কোনো অনুরোধ খোলা নেই</string>
+    <string name="tap_view_all">সব দেখতে ট্যাপ করুন</string>
+    <string name="tap_live_status">সরাসরি অবস্থা দেখতে ট্যাপ করুন</string>
+    <string name="tap_request_blood">রক্ত চাইতে ট্যাপ করুন</string>
+    <string name="received_date_fmt">পেয়েছেন %1$s</string>
+    <string name="donated_date_fmt">দান করেছেন %1$s</string>
+    <string name="not_yet">এখনও নয়</string>
+    <string name="no_requests_yet">এখনও কোনো অনুরোধ নেই</string>
+    <string name="request_count_all_time_fmt">সর্বমোট %1$dটি অনুরোধ</string>
+    <string name="anonymous_request">নামবিহীন অনুরোধ</string>
+    <string name="urgent">জরুরি</string>
+    <string name="no_short">নেই</string>
+    <string name="near">কাছে</string>
+    <string name="you">আপনি</string>
+    <string name="region_donors_fmt">%1$,d জন রক্তদাতা</string>
+    <string name="map_bangladesh">বাংলাদেশের মানচিত্র</string>
+    <string name="unknown_location">অজানা অবস্থান</string>
+    <string name="close_request_list">অনুরোধের তালিকা বন্ধ করুন</string>
+    <string name="active_requests_count_fmt">%1$dটি সক্রিয় অনুরোধ</string>
+    <string name="view_hospital_form">হাসপাতালের অনুরোধপত্র দেখুন</string>
+    <string name="no_hospital_form">হাসপাতালের অনুরোধপত্র নেই</string>
+    <string name="create_blood_request">রক্তের অনুরোধ তৈরি করুন</string>
+    <string name="distance_km_fmt">%1$.1f কিমি দূরে</string>
+    <string name="distance_unknown">দূরত্ব জানা যায়নি</string>
+    <string name="need_bags_fmt">%1$d ব্যাগ প্রয়োজন</string>
+    <string name="need_one_bag">১ ব্যাগ প্রয়োজন</string>
+    <string name="region_rangpur">রংপুর</string>
+    <string name="region_rajshahi">রাজশাহী</string>
+    <string name="region_mymensingh">ময়মনসিংহ</string>
+    <string name="region_sylhet">সিলেট</string>
+    <string name="region_dhaka">ঢাকা</string>
+    <string name="region_khulna">খুলনা</string>
+    <string name="region_barishal">বরিশাল</string>
+    <string name="region_chattogram">চট্টগ্রাম</string>
+    <!-- Blood request flow -->
+    <string name="find_right_donor_faster">দ্রুত সঠিক রক্তদাতা খুঁজুন</string>
+    <string name="tailor_form_choice">আপনার পছন্দ অনুযায়ী ফর্মটি সাজানো হবে।</string>
+    <string name="saved_blood_group">আপনার সংরক্ষিত রক্তের গ্রুপ</string>
+    <string name="saved_group_auto_used">এই অনুরোধে স্বয়ংক্রিয়ভাবে ব্যবহার হবে</string>
+    <string name="patient_name">রোগীর নাম</string>
+    <string name="hospital_contact_number">হাসপাতালের যোগাযোগ নম্বর</string>
+    <string name="patient_blood_group">রোগীর রক্তের গ্রুপ</string>
+    <string name="number_of_bags">ব্যাগের সংখ্যা</string>
+    <string name="attach_requisition_optional">হাসপাতালের অনুরোধপত্র যুক্ত করুন (ঐচ্ছিক)</string>
+    <string name="supported_document_types">PDF, JPG অথবা PNG · সর্বোচ্চ ১০ MB</string>
+    <string name="continue_to_location">অবস্থান নির্বাচন করুন</string>
+    <string name="where_is_patient">রোগী কোথায় আছেন?</string>
+    <string name="choose_location_explanation">একটি অবস্থান পদ্ধতি বেছে নিন। প্রচারের আগে পিনটি যাচাই করতে পারবেন।</string>
+    <string name="location_method_gps">আমার অবস্থান ব্যবহার করুন · আমি হাসপাতালের কাছে আছি</string>
+    <string name="location_method_hospital">তালিকা থেকে হাসপাতাল বেছে নিন</string>
+    <string name="location_method_area">অবস্থান জানা নেই · থানা/উপজেলা ব্যবহার করুন</string>
+    <string name="hospital_search_instruction">যাচাইকৃত তালিকা থেকে সঠিক হাসপাতাল খুঁজে নির্বাচন করুন।</string>
+    <string name="hospital_name">হাসপাতালের নাম</string>
+    <string name="type_thana_upazila">থানা অথবা উপজেলার নাম লিখুন</string>
+    <string name="choose_location_method">অবস্থানের পদ্ধতি বেছে নিন</string>
+    <string name="location_pin_ready">অবস্থানের পিন প্রস্তুত</string>
+    <string name="open_pin_maps">গুগল ম্যাপে পিন খুলুন</string>
+    <string name="review_request">অনুরোধ পর্যালোচনা করুন</string>
+    <string name="review_before_broadcasting">প্রচারের আগে পর্যালোচনা করুন</string>
+    <string name="nearby_donors_notified">কাছাকাছি উপযুক্ত রক্তদাতাদের সঙ্গে সঙ্গে জানানো হবে।</string>
+    <string name="blood_needed">প্রয়োজনীয় রক্ত</string>
+    <string name="hospital_contact">হাসপাতালের যোগাযোগ</string>
+    <string name="hospital_and_location">হাসপাতাল ও অবস্থান</string>
+    <string name="broadcast_nearby_donors">কাছাকাছি রক্তদাতাদের জানান</string>
+    <string name="step_details">বিবরণ</string><string name="step_location">অবস্থান</string><string name="step_review">পর্যালোচনা</string>
+    <string name="step_of_three_fmt">৩টির মধ্যে ধাপ %1$d</string>
+    <string name="location_permission_option">এই বিকল্পের জন্য অবস্থানের অনুমতি প্রয়োজন</string>
+    <string name="allow_location_or_choose">অবস্থানের অনুমতি দিন অথবা হাসপাতাল/এলাকা বেছে নিন</string>
+    <string name="saved_group_missing">আপনার সংরক্ষিত রক্তের গ্রুপ পাওয়া যায়নি। হোমে ফিরে আবার চেষ্টা করুন।</string>
+    <string name="enter_hospital_contact">হাসপাতালের যোগাযোগ নম্বর লিখুন</string>
+    <string name="select_patient_group">রোগীর রক্তের গ্রুপ নির্বাচন করুন</string>
+    <string name="bag_count_error">১ থেকে ২০-এর মধ্যে ব্যাগের সংখ্যা লিখুন</string>
+    <string name="gps_method_help">GPS মানচিত্রে আপনার বর্তমান অবস্থান দেখাবে। হাসপাতালে বা একেবারে কাছে থাকলেই এটি ব্যবহার করুন।</string>
+    <string name="hospital_method_help">কমপক্ষে ৩টি অক্ষর লিখে যাচাইকৃত তালিকা থেকে সঠিক হাসপাতাল নির্বাচন করুন।</string>
+    <string name="area_method_help">রোগীর থানা/উপজেলা লিখে নির্বাচন করুন। ওই এলাকার একটি প্রতিনিধিত্বমূলক হাসপাতালের পিন ব্যবহার হবে।</string>
+    <string name="searching_verified_hospitals">যাচাইকৃত হাসপাতাল খোঁজা হচ্ছে…</string>
+    <string name="no_verified_hospital">যাচাইকৃত হাসপাতাল পাওয়া যায়নি। অন্য নাম লিখুন অথবা থানা/উপজেলা বিকল্পটি বেছে নিন।</string>
+    <string name="verified_results_fmt">%1$dটি যাচাইকৃত ফলাফল · একটি নির্বাচন করুন</string>
+    <string name="hospital_search_unavailable">হাসপাতাল অনুসন্ধান করা যাচ্ছে না · আবার চেষ্টা করুন</string>
+    <string name="hospital_no_verified_pin">এই হাসপাতালের যাচাইকৃত পিন নেই। থানা/উপজেলা বিকল্পটি বেছে নিন।</string>
+    <string name="exact_hospital_pin_fmt">হাসপাতালের সঠিক পিন · %1$s</string>
+    <string name="verified_hospital_selected">যাচাইকৃত হাসপাতাল নির্বাচিত হয়েছে</string>
+    <string name="type_two_characters">কমপক্ষে ২টি অক্ষর লিখুন</string>
+    <string name="searching_areas">থানা/উপজেলার পরামর্শ খোঁজা হচ্ছে…</string>
+    <string name="no_matching_area">মিল আছে এমন থানা/উপজেলা পাওয়া যায়নি</string>
+    <string name="area_suggestions_fmt">%1$dটি পরামর্শ · নির্বাচন করতে ট্যাপ করুন</string>
+    <string name="area_suggestions_unavailable">এলাকার পরামর্শ পাওয়া যাচ্ছে না · সংযোগ পরীক্ষা করে আবার চেষ্টা করুন</string>
+    <string name="area_suggestions_try_again">এলাকার পরামর্শ পাওয়া যাচ্ছে না · আবার চেষ্টা করুন</string>
+    <string name="approximate_area_pin_fmt">%1$s এলাকার আনুমানিক পিন</string>
+    <string name="getting_precise_gps">সঠিক GPS অবস্থান নেওয়া হচ্ছে…</string>
+    <string name="requester_near_hospital">অনুরোধকারী হাসপাতালে বা কাছাকাছি থাকার বিষয়টি নিশ্চিত করেছেন</string>
+    <string name="current_gps_near_hospital">বর্তমান GPS · হাসপাতালের কাছে</string>
+    <string name="your_current_location">আপনার বর্তমান অবস্থান</string>
+    <string name="gps_unavailable">GPS পাওয়া যাচ্ছে না</string>
+    <string name="gps_try_alternative">GPS চালু করে আবার চেষ্টা করুন অথবা অন্য অবস্থান পদ্ধতি বেছে নিন</string>
+    <string name="no_area_selected">থানা/উপজেলা নির্বাচন করা হয়নি</string>
+    <string name="no_area_selected_message">তালিকা থেকে কিছু নির্বাচন না করলে অনুরোধকারীর অবস্থান রোগীর অবস্থান হিসেবে ব্যবহার হবে।</string>
+    <string name="ok">ঠিক আছে</string>
+    <string name="getting_requester_location">অনুরোধকারীর বর্তমান অবস্থান নেওয়া হচ্ছে…</string>
+    <string name="requester_location_for_patient">রোগীর জন্য অনুরোধকারীর বর্তমান অবস্থান ব্যবহার হচ্ছে</string>
+    <string name="requester_location_used">রোগীর জন্য অনুরোধকারীর অবস্থান ব্যবহৃত হয়েছে</string>
+    <string name="requester_current_location">অনুরোধকারীর বর্তমান অবস্থান</string>
+    <string name="could_not_get_location">আপনার অবস্থান পাওয়া যায়নি। থানা/উপজেলা নির্বাচন করুন অথবা আবার চেষ্টা করুন।</string>
+    <string name="map_pin_adjusted">মানচিত্রের পিন সমন্বয় করা হয়েছে · আনুমানিক</string>
+    <string name="custom_map_pin">নিজের নির্ধারিত মানচিত্র পিন</string>
+    <string name="review_approximate_pin">গুগল ম্যাপে আনুমানিক পিন যাচাই করুন</string>
+    <string name="select_verified_hospital">তালিকা থেকে যাচাইকৃত হাসপাতাল নির্বাচন করুন</string>
+    <string name="set_review_location">হাসপাতালের অবস্থান নির্ধারণ ও যাচাই করুন</string>
+    <string name="bags_needed_fmt">%1$d ব্যাগ প্রয়োজন</string>
+    <string name="myself_saved_group">নিজের জন্য · সংরক্ষিত রক্তের গ্রুপ</string>
+    <string name="blood_group_missing">রক্তের গ্রুপ পাওয়া যায়নি</string>
+    <string name="location_missing">অবস্থান পাওয়া যায়নি</string>
+    <string name="session_expired_sign_in">সেশনের মেয়াদ শেষ · আবার সাইন ইন করুন</string>
+    <string name="active_request_exists">নতুন অনুরোধের আগে সক্রিয় অনুরোধটি সম্পন্ন বা বাতিল করুন।</string>
+    <string name="manage_requests">অনুরোধ পরিচালনা করুন</string><string name="go_back">ফিরে যান</string>
+</resources>

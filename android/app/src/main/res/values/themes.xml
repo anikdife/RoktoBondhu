@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.RoktoBondhu" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/crimson_vitality</item>
+        <item name="colorPrimaryDark">@color/midnight_obsidian</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/bio_green</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/midnight_obsidian</item>
+        <item name="colorSurface">@color/surface_card</item>
+        <item name="colorOnSurface">@color/text_primary_on_dark</item>
+        <item name="colorOnBackground">@color/text_primary_on_dark</item>
+        <item name="android:statusBarColor">@color/midnight_obsidian</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="23">false</item>
+        <item name="android:navigationBarColor">@color/midnight_obsidian</item>
+    </style>
+
+    <style name="Theme.RoktoBondhu.HeroButton" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/crimson_vitality</item>
+        <item name="cornerRadius">18dp</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+
+    <style name="Theme.RoktoBondhu.SecondaryButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/bio_green</item>
+        <item name="android:textColor">@color/bio_green</item>
+        <item name="cornerRadius">18dp</item>
+    </style>
+
+    <style name="Theme.RoktoBondhu.CardLabel">
+        <item name="android:textColor">@color/text_secondary_on_dark</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0.03</item>
+    </style>
+
+    <style name="Theme.RoktoBondhu.CardValue">
+        <item name="android:textColor">@color/text_primary_on_dark</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Broadcast tab (Step 4) review summary same premium treatment
+         as the Digital Donor Card's labels/values. -->
+    <style name="Theme.RoktoBondhu.SummaryLabel">
+        <item name="android:textColor">@color/emergency_amber</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="Theme.RoktoBondhu.SummaryValue">
+        <item name="android:textColor">@color/text_primary_on_dark</item>
+        <item name="android:textSize">19sp</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+    </style>
+</resources>

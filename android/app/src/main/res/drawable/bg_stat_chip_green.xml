@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Frosted-glass green chip for the community-contribution row, tuned
+     to sit on the dark card surface: a stronger tint than before plus a
+     faint white top edge so it reads as glass rather than a flat tile. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="14dp" />
+    <solid android:color="#3310B981" />
+    <stroke android:width="1dp" android:color="#4DB8F5DA" />
+</shape>

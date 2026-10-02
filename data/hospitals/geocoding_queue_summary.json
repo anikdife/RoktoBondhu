@@ -1,0 +1,23 @@
+{
+  "source": "bangladesh_healthcare_facilities.json",
+  "queue": "geocoding_queue.jsonl",
+  "queued_facilities": 16579,
+  "priority_counts": {
+    "1": 276,
+    "2": 231,
+    "3": 4196,
+    "4": 2504,
+    "5": 403,
+    "6": 8965,
+    "7": 4
+  },
+  "priority_meaning": {
+    "1": "blood banks",
+    "2": "major government/medical/specialized hospitals",
+    "3": "hospitals, health complexes and trauma centres",
+    "4": "clinics",
+    "5": "medical checkup centres",
+    "6": "diagnostic and dental centres",
+    "7": "other healthcare facilities"
+  }
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Plain right-triangle filling the top-left quadrant of its own
+     square viewport. Reused for all four card corner accents by
+     rotating the ImageView instance 0/90/180/270 degrees and tinting
+     it per corner, instead of shipping four separate drawables. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M0,0 L100,0 L0,100 Z" />
+</vector>

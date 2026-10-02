@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="launcher_transparent">#00000000</color>
+    <!-- Palette Architecture, straight from the design doc. -->
+    <color name="crimson_vitality">#E63946</color>
+    <color name="midnight_obsidian">#0F172A</color>
+    <color name="pure_clean_white">#F8FAFC</color>
+    <color name="emergency_amber">#F59E0B</color>
+    <color name="bio_green">#10B981</color>
+
+    <color name="text_primary_on_dark">#F8FAFC</color>
+    <color name="text_secondary_on_dark">#94A3B8</color>
+    <color name="text_primary_on_light">#0F172A</color>
+    <color name="text_secondary_on_light">#475569</color>
+
+    <color name="surface_card">#1E293B</color>
+    <color name="divider">#334155</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Light "Impact Dashboard" home redesign -->
+    <color name="light_bg">#FBF6F5</color>
+    <color name="light_card">#FFFFFF</color>
+    <color name="light_divider">#F1E7E5</color>
+    <color name="arc_track">#F4E4E2</color>
+    <color name="chip_urgent_bg">#FDECEC</color>
+    <color name="chip_urgent_text">#E63946</color>
+    <color name="avatar_bg">#FDE0E2</color>
+    <color name="stat_icon_bg">#FBEEED</color>
+    <color name="nav_inactive">#9CA3AF</color>
+</resources>

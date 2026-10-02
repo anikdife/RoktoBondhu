@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Small gold "smart chip" accent, the visual shorthand every real ID/
+     membership card uses; purely decorative. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="5dp" />
+    <gradient
+        android:type="linear"
+        android:angle="45"
+        android:startColor="#F5D98B"
+        android:centerColor="#D4AF6A"
+        android:endColor="#B8863B" />
+    <stroke
+        android:width="0.75dp"
+        android:color="#33000000" />
+</shape>

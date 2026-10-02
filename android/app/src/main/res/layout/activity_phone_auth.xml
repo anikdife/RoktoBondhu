@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootPhoneAuth"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/midnight_obsidian"
+    android:padding="28dp">
+
+    <!-- Large, faint watermark low in the screen for texture in the
+         otherwise-empty lower half; purely decorative, first child so it
+         renders behind everything else. -->
+    <ImageView
+        android:id="@+id/ivAuthWatermark"
+        android:layout_width="260dp"
+        android:layout_height="260dp"
+        android:layout_marginBottom="8dp"
+        android:alpha="0.05"
+        android:rotation="-14"
+        android:contentDescription="@null"
+        android:src="@drawable/ic_shield_heart"
+        app:tint="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Ambient halo behind the logo; rendered before ivLogo so it sits
+         underneath it. -->
+    <View
+        android:id="@+id/viewLogoGlow"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_marginTop="18dp"
+        android:background="@drawable/bg_auth_hero_glow"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="84dp"
+        android:layout_height="84dp"
+        android:layout_marginTop="64dp"
+        android:src="@drawable/ic_launcher"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="26dp"
+        android:text="@string/welcome_to"
+        android:textColor="@color/text_secondary_on_dark"
+        android:textSize="15sp"
+        android:letterSpacing="0.08"
+        app:layout_constraintTop_toBottomOf="@id/ivLogo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/llBrandWordmark"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:id="@+id/tvBrandRokto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rokto"
+            android:textColor="#F01822"
+            android:textSize="34sp"
+            android:fontFamily="sans-serif-black"
+            android:letterSpacing="0.01"
+            android:shadowColor="#4D000000"
+            android:shadowDx="0"
+            android:shadowDy="3"
+            android:shadowRadius="6" />
+
+        <TextView
+            android:id="@+id/tvBrandBondhu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bondhu"
+            android:textColor="@color/bio_green"
+            android:textSize="34sp"
+            android:fontFamily="sans-serif-black"
+            android:letterSpacing="0.01"
+            android:shadowColor="#4D000000"
+            android:shadowDx="0"
+            android:shadowDy="3"
+            android:shadowRadius="6" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvPunchline"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:gravity="center"
+        android:text="@string/brand_tagline"
+        android:textColor="@color/emergency_amber"
+        android:textSize="15sp"
+        android:textStyle="italic"
+        android:letterSpacing="0.01"
+        app:layout_constraintTop_toBottomOf="@id/llBrandWordmark"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <View
+        android:id="@+id/viewTitleDivider"
+        android:layout_width="140dp"
+        android:layout_height="1.5dp"
+        android:layout_marginTop="18dp"
+        android:background="@drawable/bg_divider_fade"
+        app:layout_constraintTop_toBottomOf="@id/tvPunchline"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/tvSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:gravity="center"
+        android:text="@string/phone_auth_subtitle"
+        android:textColor="@color/text_secondary_on_dark"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@id/viewTitleDivider"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilPhone"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:hint="@string/phone_hint"
+        app:boxStrokeColor="@color/crimson_vitality"
+        app:boxCornerRadiusTopStart="16dp"
+        app:boxCornerRadiusTopEnd="16dp"
+        app:boxCornerRadiusBottomStart="16dp"
+        app:boxCornerRadiusBottomEnd="16dp"
+        app:hintTextColor="@color/text_secondary_on_dark"
+        app:startIconDrawable="@android:drawable/ic_menu_call"
+        app:startIconTint="@color/crimson_vitality"
+        app:layout_constraintTop_toBottomOf="@id/tvSubtitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="phone"
+            android:textColor="@color/text_primary_on_dark" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSendOtp"
+        style="@style/Theme.RoktoBondhu.HeroButton"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="20dp"
+        android:text="@string/send_otp"
+        app:icon="@android:drawable/ic_menu_send"
+        app:iconTint="@color/white"
+        app:iconGravity="textStart"
+        app:layout_constraintTop_toBottomOf="@id/tilPhone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilOtp"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:hint="@string/otp_hint"
+        app:boxStrokeColor="@color/bio_green"
+        app:boxCornerRadiusTopStart="16dp"
+        app:boxCornerRadiusTopEnd="16dp"
+        app:boxCornerRadiusBottomStart="16dp"
+        app:boxCornerRadiusBottomEnd="16dp"
+        app:hintTextColor="@color/text_secondary_on_dark"
+        app:startIconDrawable="@android:drawable/ic_lock_lock"
+        app:startIconTint="@color/bio_green"
+        app:layout_constraintTop_toBottomOf="@id/btnSendOtp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:visibility="gone">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etOtp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:maxLength="6"
+            android:textColor="@color/text_primary_on_dark" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnVerifyOtp"
+        style="@style/Theme.RoktoBondhu.SecondaryButton"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="16dp"
+        android:text="@string/verify_otp"
+        android:visibility="gone"
+        app:icon="@drawable/ic_shield_heart"
+        app:iconTint="@color/bio_green"
+        app:iconGravity="textStart"
+        app:layout_constraintTop_toBottomOf="@id/tilOtp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:indeterminateTint="@color/crimson_vitality"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/btnVerifyOtp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/tvError"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:textColor="@color/emergency_amber"
+        android:textSize="13sp"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/progressBar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
