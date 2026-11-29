@@ -1,0 +1,68 @@
+{
+  "assets": [
+    {
+      "path": "logo.png",
+      "mime": "image/png",
+      "sha256": "adea9b8d3042b3587d54b86bc513c1908455a48e7eab30c35c85c374cbedf57f"
+    },
+    {
+      "path": "blood-drop.svg",
+      "mime": "image/svg+xml",
+      "sha256": "31a12efe26acc114c8c54d08a7423b4b5e663139c7b3453e3cec0cfde73478cf"
+    },
+    {
+      "path": "orbital-corrected-logos/facebook.svg",
+      "mime": "image/svg+xml",
+      "sha256": "ba34bb0a9e43fdad665ea2b84d0363046177147e763ec3765641501779356876"
+    },
+    {
+      "path": "orbital-corrected-logos/youtube.svg",
+      "mime": "image/svg+xml",
+      "sha256": "f22826b7d99e745bbda54dc421c2c2f086373b200c5e7f7b404c4d79c3df68e2"
+    },
+    {
+      "path": "orbital-corrected-logos/tiktok-note.svg",
+      "mime": "image/svg+xml",
+      "sha256": "3e42994b156c6b36a6cc66a263caf8b1acdb9746054b93945a1599b548ff6add"
+    },
+    {
+      "path": "orbital-corrected-logos/play.svg",
+      "mime": "image/svg+xml",
+      "sha256": "6779df66019c1ac92cf3e256713399fe1edf5c2b6571120be78f34ff27c26f4a"
+    },
+    {
+      "path": "orbital-qr/facebook.svg",
+      "mime": "image/svg+xml",
+      "sha256": "54b219d2bec875f4e1758752b9f1fc0dc21f174a92dd02cb0afe5e197b076e44",
+      "verified_qr_payload": "https://www.facebook.com/profile.php?id=61596631466989"
+    },
+    {
+      "path": "orbital-qr/youtube.svg",
+      "mime": "image/svg+xml",
+      "sha256": "271313d96bb482a05070dee064a56b5ca6b86ba3cbc3e282d2e1501fcf004a81",
+      "verified_qr_payload": "https://www.youtube.com/@RoktoBondhuBD"
+    },
+    {
+      "path": "orbital-qr/tiktok.svg",
+      "mime": "image/svg+xml",
+      "sha256": "378c3ecf06ae26f7d3cc6c75ce448633dad75f4620101849646f7dfbd8f83b46",
+      "verified_qr_payload": "https://www.tiktok.com/@roktobondhubd"
+    },
+    {
+      "path": "orbital-qr/play.svg",
+      "mime": "image/svg+xml",
+      "sha256": "ab5b52e2a3618f3e622cefdda8c04abc2f05df1cb2f127dd24617b6e15204129",
+      "verified_qr_payload": "https://play.google.com/store/apps/details?id=com.roktobondhu.android"
+    },
+    {
+      "path": "orbital-qr/google-play-badge.png",
+      "mime": "image/png",
+      "sha256": "f72611e2df8e88204009fd896d05d5e8e83c77009c63943bbffa169559934849"
+    },
+    {
+      "path": "orbital-r2/bangladesh.svg",
+      "mime": "image/svg+xml",
+      "sha256": "014d705f09ef5ada65959d4f7bcf7083fe7b597156a36544b75f83e1ef5ab58f"
+    }
+  ]
+}
