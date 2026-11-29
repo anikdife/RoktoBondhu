@@ -9,17 +9,26 @@ jobs:
   monitor:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: .github/rokto-monitor
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm install --no-save --ignore-scripts playwright@1.65.0
+          cache: npm
+          cache-dependency-path: .github/rokto-monitor/package-lock.json
+      - run: npm ci --ignore-scripts
       - run: npx playwright install --with-deps chromium
-      - run: node .github/rokto-monitor/monitor.mjs
+      - run: node --test monitor.test.mjs
+      - run: node monitor.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: production-asset-monitor
-          path: monitor-output/
+          path: .github/rokto-monitor/monitor-output/
           if-no-files-found: warn
+          retention-days: 14
