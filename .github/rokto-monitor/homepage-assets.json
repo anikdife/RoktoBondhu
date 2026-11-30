@@ -63,6 +63,11 @@
       "path": "orbital-r2/bangladesh.svg",
       "mime": "image/svg+xml",
       "sha256": "014d705f09ef5ada65959d4f7bcf7083fe7b597156a36544b75f83e1ef5ab58f"
+    },
+    {
+      "path": "rokto-social-preview-v1.png",
+      "mime": "image/png",
+      "sha256": "f8f50977466322b9a1cd824244bbad2a5d6ad9cdbef8631b06fd8946503fb3bc"
     }
   ]
 }
